@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Bondhu</title>
+<style>
+body {
+  margin: 0;
+  background: #101827;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 25px;
+  background: #172b48;
+}
+h1 { color: #55d6ff; }
+main { padding: 25px 15px; }
+textarea {
+  width: 90%;
+  height: 120px;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+button {
+  margin: 12px;
+  padding: 13px 28px;
+  border: 0;
+  border-radius: 10px;
+  background: #08a9e8;
+  color: white;
+  font-size: 17px;
+}
+#answer {
+  margin: 20px;
+  padding: 15px;
+  background: #1d2b40;
+  border-radius: 12px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🤖 AI Bondhu</h1>
+<p>আপনার নিজের AI সহকারী</p>
+</header>
+<main>
+<h2>আমাকে কিছু জিজ্ঞাসা করুন</h2>
+<textarea id="question" placeholder="এখানে লিখুন..."></textarea>
+<br>
+<button onclick="ask()">পাঠান</button>
+<div id="answer">আমি আপনার প্রশ্নের অপেক্ষায় আছি।</div>
+</main>
+<script>
+function ask() {
+ const q = document.getElementById('question').value;
+ document.getElementById('answer').innerText =
+ q ? "আপনার বার্তা পেয়েছি: " + q :
+ "দয়া করে কিছু লিখুন।";
+}
+</script>
+</body>
+</html>
